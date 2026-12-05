@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"fn":["parse_shift_jis","parse_utf8"],"macro":[["ir",1],["ir_enum",1]],"mod":["ast","ir","time","timetable"],"struct":["EcoString"]};
