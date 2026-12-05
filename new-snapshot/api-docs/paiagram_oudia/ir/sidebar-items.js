@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["DiagramLineStyle","StationSize","StationTimetableMode"],"fn":["first_bool","first_str","first_str_parse","parse_trips"],"mod":["error","macros"],"struct":["Diagram","Root","Route","ServiceClass","Station"]};
