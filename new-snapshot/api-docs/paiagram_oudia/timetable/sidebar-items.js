@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["Direction","ParseServiceModeError","ParseTimetableEntryError","ServiceMode"],"fn":["locate_hierarchy_target","make_hierarchy","parse_timetable_entries"],"mod":["op_field_type","operation","serialize"],"struct":["Color","TimetableEntry","Trip"]};
