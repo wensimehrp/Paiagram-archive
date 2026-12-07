@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["OudFileType"],"fn":["connect_intervals","make_service_class_lookup","make_station_lookup","parse_oudia"]};
