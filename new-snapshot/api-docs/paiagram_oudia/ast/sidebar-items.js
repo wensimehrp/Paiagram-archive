@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["Ast","AstToken"],"fn":["parse_object_content"],"mod":["iter","serialize"],"struct":["ObjectBody"],"type":["AstStr","Span"]};
