@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["SortMethod","SortPosition"],"fn":["sort_timetable_columns"]};
