@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["StationRecord"],"fn":["gen_progress"],"mod":["prep_marey","prep_route_timetable","sort_route_timetable"],"struct":["MareyCache","MareyCoord","RouteInterval","RouteIntervals"],"type":["MareyLines","MareyPoint"]};
