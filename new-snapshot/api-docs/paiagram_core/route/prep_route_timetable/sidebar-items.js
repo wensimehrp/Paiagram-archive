@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["TimetableCell"],"fn":["merge_or_push_columns"],"struct":["RouteTimetable","TimetableFlags"],"type":["TimetableColumn"]};
