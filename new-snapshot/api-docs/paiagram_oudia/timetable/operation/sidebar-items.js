@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["ArrivalOp","DecouplePosition","DepartureOp","NextTrainMergeMode","OpType","ParseOperationError"],"macro":[["op",1]],"trait":["Operation"]};
