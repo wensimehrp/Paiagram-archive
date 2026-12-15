@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"fn":["_make_trip_segments","make_trip_segments"],"struct":["TripAllEdges"]};

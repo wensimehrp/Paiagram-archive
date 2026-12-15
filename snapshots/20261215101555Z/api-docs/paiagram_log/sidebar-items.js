@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["MessageKind"],"fn":["disp_msg","init"],"mod":["toast"],"static":["MESSAGE_TX"],"struct":["Logger","Message","Notifications"],"trait":["CustomMessage"]};
