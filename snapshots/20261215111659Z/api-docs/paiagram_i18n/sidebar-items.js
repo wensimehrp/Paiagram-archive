@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"constant":["DOMAIN","FALLBACK_LANGUAGE"],"enum":["AppLanguage"],"fn":["current_language","init","language_loader","requested_languages","resolve_auto","set_language"],"macro":["fl",["make_lang",1],["tr",1]],"static":["LANGUAGE_LOADER"],"struct":["LocaleAssets","Locales"]};
