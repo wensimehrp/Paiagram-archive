@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["SortMethod","SortOrder"],"fn":["gen_avg_run_time","gen_busyness","interp_time","sort_timetable_columns"]};
