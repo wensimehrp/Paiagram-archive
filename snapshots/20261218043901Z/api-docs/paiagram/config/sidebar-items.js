@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["strings"],"struct":["Preferences","Settings"]};
