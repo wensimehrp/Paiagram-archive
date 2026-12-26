@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"constant":["SOURCE","SOURCE_PATH"],"fn":["collect_expression_variables","collect_inline_expression_variables","collect_pattern_variables","generate_string_definitions"]};
