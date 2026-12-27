@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["FluentValue","Language"],"fn":["format","format_in","init"],"macro":[["make_lang",1]],"mod":["build"],"static":["CURR_LANG"],"struct":["FluentArgs"],"type":["Bundle"]};
